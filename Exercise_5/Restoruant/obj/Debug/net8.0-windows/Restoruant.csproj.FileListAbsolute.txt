@@ -1,0 +1,34 @@
+D:\C# lesson\Restoruant\Restoruant\bin\Debug\net8.0-windows\Restoruant.exe
+D:\C# lesson\Restoruant\Restoruant\bin\Debug\net8.0-windows\Restoruant.deps.json
+D:\C# lesson\Restoruant\Restoruant\bin\Debug\net8.0-windows\Restoruant.runtimeconfig.json
+D:\C# lesson\Restoruant\Restoruant\bin\Debug\net8.0-windows\Restoruant.dll
+D:\C# lesson\Restoruant\Restoruant\bin\Debug\net8.0-windows\Restoruant.pdb
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\Restoruant.Form1.resources
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\Restoruant.csproj.GenerateResource.cache
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\Restoruant.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\Restoruant.AssemblyInfoInputs.cache
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\Restoruant.AssemblyInfo.cs
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\Restoruant.csproj.CoreCompileInputs.cache
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\Restoruant.dll
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\refint\Restoruant.dll
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\Restoruant.pdb
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\Restoruant.genruntimeconfig.cache
+D:\C# lesson\Restoruant\Restoruant\obj\Debug\net8.0-windows\ref\Restoruant.dll
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\bin\Debug\net8.0-windows\Restoruant.exe
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\bin\Debug\net8.0-windows\Restoruant.deps.json
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\bin\Debug\net8.0-windows\Restoruant.runtimeconfig.json
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\bin\Debug\net8.0-windows\Restoruant.dll
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\bin\Debug\net8.0-windows\Restoruant.pdb
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.Form1.resources
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.Properties.Resources.resources
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.csproj.GenerateResource.cache
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.AssemblyInfoInputs.cache
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.AssemblyInfo.cs
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.csproj.CoreCompileInputs.cache
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.sourcelink.json
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.dll
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\refint\Restoruant.dll
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.pdb
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\Restoruant.genruntimeconfig.cache
+C:\Users\mikoq\Source\Repos\Exercise_5\Restoruant\obj\Debug\net8.0-windows\ref\Restoruant.dll
